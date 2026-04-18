@@ -50,6 +50,6 @@ public class Main {
         reporteService.mostrarReporteVentas();
         reporteService.mostrarResumen();
 
-        System.out.println("=== FIN ===");
+        System.out.println("=== FIN ===asd");
     }
 }
